@@ -1,1 +1,1 @@
-# cs361
+# cs361 - SML Practice
